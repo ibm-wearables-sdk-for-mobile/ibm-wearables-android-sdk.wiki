@@ -6,8 +6,8 @@ Connecting to a device
 
 To connect to a Wearable Device, simply create an instance of the device's class and call the `connect` method of the controller.
 
-**Example:** Start the connection process to the SensorTag device
-```swift
+**Example:** Start the connection process to Andoird Wear device
+```java
 let sensorTag = SensorTag()
 controller.connect(sensorTag)
 ```

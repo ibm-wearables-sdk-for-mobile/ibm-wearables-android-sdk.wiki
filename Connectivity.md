@@ -6,15 +6,13 @@ Connecting to a device
 
 To connect to a Wearable Device, simply create an instance of the device's class and call the `connect` method of the controller.
 
-**Example:** Start the connection process to Andoird Wear device
+**Example:** Start the connection process to Android Wear device
 ```java
-let sensorTag = SensorTag()
-controller.connect(sensorTag)
+controller.connect(Context, new AndroidWear())
 ```
 
-You can delegate the connection status to any class that confirms <tt>ConnectionStatusDelegate</tt>.
+You can receive updates about connection status to any class that implements `ConnectionStatusListener`.
 
-	
 
 **Example:** Connecting to a device and handling the delegation of the connection status	 
   

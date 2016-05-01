@@ -124,43 +124,51 @@ Once you have registered all the listeners to the sensors you are interested in,
 
 **Example:** Entire flow of connecting to the device and receiving accelerometer data
 ```java 
-class ViewController: UIViewController, ConnectionStatusDelegate {     
-    let controller = MobileEdgeController()
-    let sensorTag = SensorTag()
+public class MainActivity extends Activity implements ConnectionStatusListener{
 
-    override func viewDidLoad() {
-        super.viewDidLoad()
-        controller.delegate = self
+    MobileEdgeController controller = new MobileEdgeController();
+    AndroidWear androidWear = new AndroidWear();
 
-        //register the listener function for accelerometer
-        controller.sensors.accelerometer.registerListener(accelerometerDataListener)
-     
-        //connect to the device
-        controller.connect(sensorTag)
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+
+        controller.setConnectionListener(this);
+
+        //connect to android wear device
+        controller.connect(this,androidWear);
+
+
+        //register the listener function using the controller
+        controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<AccelerometerData>() {
+
+            //this method will be called each time accelerometer data is changed
+            @Override
+            public void onSensorDataChanged(AccelerometerData data) {
+                //Handle the accelerometer data change
+            }
+        });
     }
-     
-    //this function will be called each time accelerometer data of a sensor is changed 
-    func accelerometerDataListener(data:AccelerometerData){
-         print("Accelerometer Data")
-         print("X = \(data.x)")
-         print("Y = \(data.y)")
-         print("Z = \(data.z)")
-    }
-     
-    func connectionStatusChanged(deviceName:String, withStatus status:ConnectionStatus){
-        switch status{
-        case .Connected:
-            //turn the accelerometer sensor on once connected to the device 
-            controller.sensors.accelerometer.on()
-        
-        case .Disconnected:
-            //Disconnected from the device
-            
-        case .BluetoothUnavailable:
-            //Bluetooth of the mobile device is unavailable
-            
-        case .DeviceUnavailable:
-            //The device is unavailable
+
+    @Override
+    public void onConnectionStatusChanged(String deviceName, ConnectionStatus status) {
+
+        switch (status){
+
+            case Connected:
+                //Successfully connected to a device
+                break;
+            case Disconnected:
+                //Disconnected from the device
+                break;
+            case BluetoothUnavailable:
+                //Bluetooth of the mobile device is unavailable
+                break;
+            case DeviceUnavailable:
+                //The device is unavailable
+                break;
         }
     }
+}
 ```

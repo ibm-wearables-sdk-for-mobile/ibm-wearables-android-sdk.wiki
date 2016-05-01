@@ -118,13 +118,12 @@ Once you have registered all the listeners to the sensors you are interested in,
 
 
 **Example:** Turn the accelerometer sensor on
-```swift 
+```java 
  controller.sensors.accelerometer.on()
 ```
 
-
 **Example:** Entire flow of connecting to the device and receiving accelerometer data
-```swift 
+```java 
 class ViewController: UIViewController, ConnectionStatusDelegate {     
     let controller = MobileEdgeController()
     let sensorTag = SensorTag()

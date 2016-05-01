@@ -80,14 +80,13 @@ The user-defined listener function will be called every time the sensor's data i
 ```java 
 
 //register the listener function using the controller
-        controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<AccelerometerData>() {
-
-            //this method will be called each time accelerometer data is changed
-            @Override
-            public void onSensorDataChanged(AccelerometerData data) {
-                //Handle the accelerometer data change
-            }
-        });
+controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<AccelerometerData>() {
+     //this method will be called each time accelerometer data is changed
+     @Override
+     public void onSensorDataChanged(AccelerometerData data) {
+            //Handle the accelerometer data change
+     }
+});
 ```
 
 

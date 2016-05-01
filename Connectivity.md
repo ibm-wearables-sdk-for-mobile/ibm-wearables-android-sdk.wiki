@@ -84,7 +84,7 @@ controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<
      //this method will be called each time accelerometer data is changed
      @Override
      public void onSensorDataChanged(AccelerometerData data) {
-            //Handle the accelerometer data change
+            //handle the accelerometer data change
      }
 });
 ```
@@ -100,7 +100,7 @@ controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<
 
     @Override
     public void onSensorDataChanged(AccelerometerData data) {
-        //Update the UI with new data
+        //update the UI with new data
     }
 });
 
@@ -109,7 +109,7 @@ controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<
 controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<AccelerometerData>() {
     @Override
     public void onSensorDataChanged(AccelerometerData data) {
-        //Send the data to remote service
+        //send the data to remote service
     }
 });
 ```
@@ -146,7 +146,7 @@ public class MainActivity extends Activity implements ConnectionStatusListener{
             //this method will be called each time accelerometer data is changed
             @Override
             public void onSensorDataChanged(AccelerometerData data) {
-                //Handle the accelerometer data change
+                //handle the accelerometer data change
             }
         });
     }
@@ -161,13 +161,13 @@ public class MainActivity extends Activity implements ConnectionStatusListener{
                 controller.sensors.accelerometer.on();
                 break;
             case Disconnected:
-                //Disconnected from the device
+                //disconnected from the device
                 break;
             case BluetoothUnavailable:
-                //Bluetooth of the mobile device is unavailable
+                //bluetooth of the mobile device is unavailable
                 break;
             case DeviceUnavailable:
-                //The device is unavailable
+                //the device is unavailable
                 break;
         }
     }

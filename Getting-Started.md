@@ -29,7 +29,7 @@ a device-based class (called `Connector`) that is responsible for the connection
 
 **Example:** Connecting to an Android wear device 
 ```java
-controller.connect(Context, new AndroidWear()) //Start a connection to an Android wear device
+controller.connect(Context, new AndroidWear()) //start a connection to the watch
 ```
 
 

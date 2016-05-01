@@ -157,7 +157,8 @@ public class MainActivity extends Activity implements ConnectionStatusListener{
         switch (status){
 
             case Connected:
-                //Successfully connected to a device
+                //turn the sensor on to start receiving data
+                controller.sensors.accelerometer.on();
                 break;
             case Disconnected:
                 //Disconnected from the device

@@ -17,7 +17,7 @@ MobileEdge Controller
 
 To start using the `MobileEdgeController` API, simply create an instance of it, for example:
 
-```android
+```java
 MobileEdgeController controller = new MobileEdgeController()
 ```
 

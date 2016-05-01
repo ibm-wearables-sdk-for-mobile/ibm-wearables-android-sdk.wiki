@@ -93,21 +93,25 @@ controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<
 *Note: You can register more that one listener for each type of sensor.*
 
 
-**Example:** Register two different listeners for the temperature sensor
-```swift 
+**Example:** Register two different listeners for the accelerometer sensor
+```java 
 //register the first listener
-controller.sensors.temperature.registerListener(temperatureUpdatedUI)
- 
+controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<AccelerometerData>() {
+
+    @Override
+    public void onSensorDataChanged(AccelerometerData data) {
+        //Update the UI with new data
+    }
+});
+
+
 //register the second listener
-controller.sensors.temperature.registerListener(temperatureUpdatedAnalytics)
-   
-func temperatureUpdatedUI(data: TemperatureData) {
-     let temperature = data.temperature  //use the temperature to update the UI
-}
-     
-func temperatureUpdatedAnalytics(data: TemperatureData) {
-     let temperature = data.temperature  //use the temperature for analytics
-}
+controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<AccelerometerData>() {
+    @Override
+    public void onSensorDataChanged(AccelerometerData data) {
+        //Send the data to remote service
+    }
+});
 ```
 
 Once you have registered all the listeners to the sensors you are interested in, you can connect to the device and turn the sensors on. The listeners' functions will then start to receive data.

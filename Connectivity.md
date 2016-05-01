@@ -77,18 +77,17 @@ The user-defined listener function will be called every time the sensor's data i
 *Note: Use the* `getSupportedSensors` *function to get a list of supported sensors for each device.*
  
 **Example:** Register a listener for the accelerometer sensor
-```swift 
+```java 
 
 //register the listener function using the controller
-controller.sensors.accelerometer.registerListener(accelerometerDataListener)
-     
-//this function will be called each time accelerometer data is changed
-func accelerometerDataListener(data: AccelerometerData){ 
-     print("Accelerometer Data")
-     print("X = \(data.x)")
-     print("Y = \(data.y)")
-     print("Z = \(data.z)")
-}
+        controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<AccelerometerData>() {
+
+            //this method will be called each time accelerometer data is changed
+            @Override
+            public void onSensorDataChanged(AccelerometerData data) {
+                //Handle the accelerometer data change
+            }
+        });
 ```
 
 

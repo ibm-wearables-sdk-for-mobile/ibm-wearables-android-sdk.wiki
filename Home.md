@@ -5,10 +5,7 @@
 2. Retrieves the raw data of the devices’ sensors.
 
 #### Ready-made connectors to the following devices:
-1. Texas Instruments SensorTag
-2. Microsoft Band
-3. Gemsense
-4. Future: Apple Watch
+1. Android wear devices
 
 #### Extensibility
 1. Utilize the SDK to build a custom connector in order to connect with other BLE devices.
@@ -22,10 +19,6 @@
 #### Interpretation SDK
 1. Facilitates the identification of real world phenomena from raw data.
 
-#### Ready-made interpreters
-1. Fall Detection
-2. Excessive Temperature Detection
-
 #### Extensibility
 1. Utilize the SDK to build a custom interpretation algorithm in order to identify different types of phenomena.
 2. A code sample is provided.
@@ -38,10 +31,3 @@ A short overview video is available at: https://youtu.be/LMQi5syT7bU
 A more detailed how-to video is available at: https://youtu.be/rR6rM7A8ouo
 
 ***Secure your free access to the Gesture Recognition cloud service by registering now at: http://wearables.mybluemix.net/*** 
-
-
-
-
-#The overall conceptual structure is illustrated below:#
-
-![diagram_for_content](https://cloud.githubusercontent.com/assets/16938963/12943831/8aaa450a-cfec-11e5-95da-2b5c7891a39d.png)

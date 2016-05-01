@@ -14,40 +14,47 @@ controller.connect(Context, new AndroidWear())
 You can receive updates about connection status to any class that implements `ConnectionStatusListener`.
 
 
-**Example:** Connecting to a device and handling the delegation of the connection status	 
+**Example:** Connecting to a device and handling the connection status	 
   
 
 
+```java
+public class MainActivity extends Activity implements ConnectionStatusListener{
+
+    MobileEdgeController controller = new MobileEdgeController();
+    AndroidWear androidWear = new AndroidWear();
 
 
-```swift
-class ViewController: UIViewController, ConnectionStatusDelegate {
-    let controller = MobileEdgeController()
-    let sensorTag = SensorTag()
-      
-    override func viewDidLoad() {
-        super.viewDidLoad()
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
 
-        controller.delegate = self
-        controller.connect(sensorTag)
+        controller.setConnectionListener(this);
+
+        //connect to android wear device
+        controller.connect(this,androidWear);
     }
-      
-  func connectionStatusChanged(deviceName: String, withStatus status: ConnectionStatus) {
-        switch status{
-        case .Connected:
-            //Succesfull connections to a device
-            
-        case .Disconnected:
-            //Disconnected from the device
-            
-        case .BluetoothUnavailable:
-            //Bluetooth of the mobile device is unavailable
-            
-        case .DeviceUnavailable:
-            //The device is unavailable
+
+    @Override
+    public void onConnectionStatusChanged(String deviceName, ConnectionStatus status) {
+
+        switch (status){
+
+            case Connected:
+                //Successfully connected to a device
+                break;
+            case Disconnected:
+                //Disconnected from the device
+                break;
+            case BluetoothUnavailable:
+                //Bluetooth of the mobile device is unavailable
+                break;
+            case DeviceUnavailable:
+                //The device is unavailable
+                break;
         }
     }
- }
+}
 ```
 	
 	

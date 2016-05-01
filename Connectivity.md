@@ -140,7 +140,7 @@ public class MainActivity extends Activity implements ConnectionStatusListener{
         controller.connect(this,androidWear);
 
 
-        //register the listener function using the controller
+        //register the listener using the controller
         controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<AccelerometerData>() {
 
             //this method will be called each time accelerometer data is changed

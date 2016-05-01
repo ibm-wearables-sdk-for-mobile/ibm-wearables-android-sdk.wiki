@@ -27,14 +27,9 @@ The `MobileEdgeController` manages the connection flow to a device for you.
 The main use of the connection is a single function named `connect`. This function receives
 a device-based class (called `Connector`) that is responsible for the connection to a specific device.
 
-**Example:** Connecting to different types of devices 
-```swift
-controller.connect(SensorTag()) //Start a connection to a Sensor Tag device
-//Or
-controller.connect(MicrosoftBand()) //Start a connection to a Microsoft Band device
-//Or 
-controller.connect(Gemsense()) //Start a connection to a Gemsense device
-
+**Example:** Connecting to an Android wear device 
+```java
+controller.connect(Context, new AndroidWear()) //Start a connection to an Android wear device
 ```
 
 

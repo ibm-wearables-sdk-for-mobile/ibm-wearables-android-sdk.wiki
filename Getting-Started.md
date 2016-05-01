@@ -29,7 +29,7 @@ a device-based class (called `Connector`) that is responsible for the connection
 
 **Example:** Connecting to an Android wear device 
 ```java
-controller.connect(Context, new AndroidWear()) //start a connection to the watch
+controller.connect(Context, new AndroidWear()) //start connection to the watch
 ```
 
 
@@ -42,7 +42,7 @@ for all the devices.
 #### Interpretation of the data
 Usually after your successful connection to a device, you want to get notifications when 
 the interpretation of the sensor's data changes (like heart rate increased dramatically, temperature dropped below some point etc..).
-IBM MobileEdge allows you to create and register custom logic classes (called`Interpretations`) that notify you about a variety of recognized data changes. 
+IBM MobileEdge allows you to create and register custom logic classes (called `Interpretations`) that notify you about a variety of recognized data changes. 
 
 
 For more information about the API of the controller see the following sections.

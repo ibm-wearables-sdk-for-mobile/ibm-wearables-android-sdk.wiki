@@ -20,7 +20,7 @@ To create a new interpretation class, follow these steps:
 
 In this example, we will create a simple algorithm that identifies a situation of sleeping (for simplicity, let's say user considered sleeping when his heart rate dropped under 64 beats per minute).
 
-First we will create a new interpretation calls called `SleepDetection`.
+In this example the the new interpretation will be represented by the `SleepDetection` class.
 
 
 **Example:** Create the `SleepDetection` class

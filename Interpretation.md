@@ -2,31 +2,8 @@
 Data interpretation is the process that turns raw data collected from the Wearable Devices into insights about the user's current situation, context, activity, mood and more.
 
 After you've successfully connected to the device and managed to get the necessary data, the next step would usually be interpreting that data.
-Data Interpretation requires the utilization of an interpretation algorithm. You can either use one of the readily available algorithms (Fall Detection or Excessive Temperature Detection) or utilize the SDK to build your own custom interpretation code.
+Data Interpretation requires the utilization of an interpretation algorithm. 
 
-# Interpreting raw data using an existing algorithm
-
-To interpret the data you should register interpretation classes using the `MobileEdgeController` class. This normally requires three steps:
-
-1. Create an instance of your interpretation class.
-2. Register a listener to the newly created instance to receive notifications when interpretation occurs.
-3. Register the newly created interpretation class in the system using the `MobileEdgeController`.
-
-The registration of the interpretation class can be achieved using a single call to the `registerInterpretation` method of the `MobileEdgeController`.
-
-**Example:** Registering a `FallDetection` interpretation
-```swift 
-//create new instance of the 'FallDetection' class 
-let fallDetection = FallDetection()
-
-//register an instance of 'FallDetection' with listener function 'fallDetected'
-controller.registerInterpretation(fallDetection, withListener: fallDetected)
-     
-//this function will be called when a fall of the device is detected
-func fallDetected(additonalInfo: AnyObject!) {
-     print("A fall of the device was detected!")     
-}
-```
 
 Defining a custom interpretation algorithm
 ==========================================
@@ -39,9 +16,9 @@ To create a new interpretation class, follow these steps:
 3. Register listeners for the sensors required by your interpretation.
 4. Implement the logic of the interpretation.
 
-## Example: Identifying excessive temperature ##
+## Example: Identifying when user goes to sleep ##
 
-In this example, we will create a simple algorithm that identifies a situation of excessive temperature (for simplicity, let's say it occurs when the temperature measured by the sensor exceeds 80°F).
+In this example, we will create a simple algorithm that identifies a situation of sleeping (for simplicity, let's say user considered sleeping when his heart rate dropped under 64 beats per minute).
 
 
 We will now create a new interpretation called `HighTemperatureDetection`.

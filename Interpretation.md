@@ -20,13 +20,11 @@ To create a new interpretation class, follow these steps:
 
 In this example, we will create a simple algorithm that identifies a situation of sleeping (for simplicity, let's say user considered sleeping when his heart rate dropped under 64 beats per minute).
 
-
-We will now create a new interpretation called `HighTemperatureDetection`.
-
+First we will create a new interpretation calls called `SleepDetection`.
 
 
-**Example:** Defining the `HighTemperatureDetection` class
-```swift 
+**Example:** Create the `SleepDetection` class
+```java 
 
 //Step 1: create class that extends BaseInterpretation
 class HighTemperatureDetection : BaseInterpretation {

@@ -3,7 +3,7 @@ The recording application provides you with a url to download a `.js` gesture re
 
 * Copy the `.js` file into your project.
 
-  You may place the file in any folder, just drag and drop the `.js` file into your project.
+  It is recommended to copy the `.js` to the assets folder of your project.
 
 
 * Create an instance of the `Classification` class and use your instance of `MobileEdgeController` to register it.

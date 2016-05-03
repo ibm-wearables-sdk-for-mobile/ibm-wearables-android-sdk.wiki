@@ -1,5 +1,5 @@
 # Overview
-Some connectors are provided by the framework. However if you want to utilize a Wearable Device with no provided connector, you can use the SDK to create your own.
+By Default MobileEdge provided a connecter to all the Android Waer devices. However if you want to utilize a Wearable Device with no provided connector, you can use the SDK to create your own.
 
 # How to create a custom connector
 Each new connector must extend the base `DeviceConnector` class.
@@ -7,25 +7,34 @@ Each new connector must extend the base `DeviceConnector` class.
 To create a custom connector follow these steps:
 
 * Update the name of the new device using the `deviceName` property. 
-It is recommended to update the name of the device using the constructor of the connector.
+It is recommended to update the name of the device using the base constructor of the connector.
 
 **Example:** Update the device name in the custom connector
-```swift
-public class CustomExampleConnector : DeviceConnector{
-    public override init(){
-        super.init()
-        self.deviceName = "New Device Name"
+```java
+
+public class CustomExampleConnector extends DeviceConnector{
+
+    public CustomExampleConnector() {
+        super("Your Device Name");
     }
-} 
+}
 ```
 
-* Override the `getSupportedSensors` function to return all the sensor types that the new device supports.
+* Override the `getSupportedSensors` method to return all the sensor types that the new device supports.
 
 **Example:** Return the list of supported devices
-```swift
-override public func getSupportedSensors() -> [SensorType]{
-      return [.Accelerometer,.Gyroscope] //And more...
-} 
+```java
+@Override
+protected List<SensorType> getSupportedSensors() {
+
+    ArrayList supportedSensors = new ArrayList();
+    supportedSensors.add(SensorType.Accelerometer);
+    supportedSensors.add(SensorType.Gyroscope);
+    supportedSensors.add(SensorType.HeartRate);
+
+    return supportedSensors;
+}
+
 ```
 
 * Override the `connect` function. This will allow you to connect to your device

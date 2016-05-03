@@ -30,7 +30,7 @@ protected List<SensorType> getSupportedSensors() {
     ArrayList supportedSensors = new ArrayList();
     supportedSensors.add(SensorType.Accelerometer);
     supportedSensors.add(SensorType.Gyroscope);
-    supportedSensors.add(SensorType.HeartRate);
+    ...
 
     return supportedSensors;
 }

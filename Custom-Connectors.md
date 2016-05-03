@@ -34,18 +34,20 @@ protected List<SensorType> getSupportedSensors() {
 
     return supportedSensors;
 }
-
 ```
 
 * Override the `connect` function. This will allow you to connect to your device
+Note: Each connection process should end with notifying about the connection status
+(by calling to `updateConnectionStatus` method)
 
 **Example:** Connect to a custom device 
-```swift
-override public func connect(connectionStatusDelegate:ConnectionStatusDelegate!){
-        super.connect(connectionStatusDelegate)
-        
-        //make a connection to your device, 
-        //use the connectionStatusDelegate to update about the connection status
+```java
+@Override
+public void connect(Context context, ConnectionStatusListener connectionListener){
+    super.connect(context,connectionListener);
+
+    //make a connection to your device, 
+    //Don't forget to call updateConnectionStatus(ConnectionStatus.Connected) to update about the connection status
 }
 ```
 *Note: Make sure to update the connection status using the `connectionStatusDelegate` that was returned by the `connect` function call.*

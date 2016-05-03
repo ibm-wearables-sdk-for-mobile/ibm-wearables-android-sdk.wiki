@@ -73,7 +73,7 @@ The registration of the interpretation class can be achieved using a single call
 
 To receive notification about the detection of the interpretation, you will need to register a listener for the interpretation. To register the listener use 'setListener' method of your interpretation.
 
- **Example:** registering the custom `SleepDetection` interpretation class
+ **Example:** Registering the custom `SleepDetection` interpretation class
  
 ```java
 //create a new instance of the 'SleepDetection' class

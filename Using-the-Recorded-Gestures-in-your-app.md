@@ -26,17 +26,16 @@ classification.setListener(new InterpretationListener() {
         }
     });
 ```
-* Create an instance of the `Classification` class and use your instance of `MobileEdgeController` to register it.
+* Register the classification using the controller.
 
 **Example:** Register new instance of `Classification` class 
 ```java
 
-
-//use the Mobile Edge controller to register the classification
+//use the controller to register the classification
 controller.registerInterpretation(classification)
 ```
 
-* Load your `.js` gesture recognition algorithm file to the classification algorithm:
+* Load your `.js` gesture recognition algorithm files to the classification algorithm:
 
   Use the function named `loadGesturesByNames` to load all the gesture recognition algorithm files you want to utilize in your app.
 

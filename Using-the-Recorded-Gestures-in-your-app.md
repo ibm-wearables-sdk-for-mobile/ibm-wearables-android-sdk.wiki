@@ -6,11 +6,31 @@ The recording application provides you with a url to download a `.js` gesture re
   It is recommended to copy the `.js` to the assets folder of your project.
 
 
+* Create an instance of the `Classification` class, and set a listener to get notifications when a specific gesture is detected
+
+
+**Example:** Create `Classification` class instance and set its listener
+```java
+
+Classification classification = Classification(ApplicationContext)
+
+//set the listener
+classification.setListener(new InterpretationListener() {
+        @Override
+        public void onInterpretationDetected(String name, Object additionalInfo) {
+            //Called once some gesture was detected
+
+            if (name.equals("Hand Up")){
+              //...
+            }
+        }
+    });
+```
 * Create an instance of the `Classification` class and use your instance of `MobileEdgeController` to register it.
 
 **Example:** Register new instance of `Classification` class 
-```swift
-let classification = Classification()
+```java
+
 
 //use the Mobile Edge controller to register the classification
 controller.registerInterpretation(classification)
@@ -31,31 +51,7 @@ classification.loadGesturesByNames(allGestures)
 ```
 
 
-* Register a listener to get notifications when a gesture is detected
 
-   Define a listener that will trigger a function of your choice whenever a gesture is detected. 
-
-**Example:** Register a listener 
-```swift
-//register the listener
-classification.registerListener(onGestureDetected)
-
-//this method will be called every time some gesture is detected
-func onGestureDetected(additonalInfo: AnyObject!) {
-
-   //get the detected gesture name
-   let gestureName = additonalInfo["recognized"] as? String
-
-   //get the detected gesture likelihood 
-   let score = additonalInfo["score"] as? Int
-
-   //get information about other gestures
-   let otherInfo = additonalInfo["others"] as? String
-
-   //define your actions ... 
-}
-
-```
 
 * Set custom threshold values
 

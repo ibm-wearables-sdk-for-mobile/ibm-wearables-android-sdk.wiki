@@ -66,6 +66,9 @@ public class SleepDetection extends BaseInterpretation {
 
 Once you have created your custom interpretation, you can register in the system using the `controller`.
 
+Registering interpretation
+==========================================
+
  **Example:** Using the custom `HighTemperatureDetection` interpretation class
  
 ```swift

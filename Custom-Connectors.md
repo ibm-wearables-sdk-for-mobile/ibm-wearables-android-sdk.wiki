@@ -37,7 +37,7 @@ protected List<SensorType> getSupportedSensors() {
 ```
 
 * Override the `connect` function. This will allow you to connect to your device
-Note: Each connection process should end with notifying about the connection status
+*Note: Each connection process should end with notifying about the connection status
 (by calling to `updateConnectionStatus` method)
 
 **Example:** Connect to a custom device 
@@ -50,14 +50,16 @@ public void connect(Context context, ConnectionStatusListener connectionListener
     //Don't forget to call updateConnectionStatus(ConnectionStatus.Connected) to update about the connection status
 }
 ```
-*Note: Make sure to update the connection status using the `connectionStatusDelegate` that was returned by the `connect` function call.*
 
 * Override the `disconnect` function to disconnect from your device.
 
 **Example:** Disconnect from a custom device 
-```swift
-override public func disconnect(){
-        //disconnect from the device
+```java
+@Override
+public void disconnect() {
+    super.disconnect();
+    //Disconnect from your device
+    //Don't forget to call updateConnectionStatus(ConnectionStatus.Disconnected) to update about the connection status
 }
 ```
 

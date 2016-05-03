@@ -76,16 +76,16 @@ contains three registration points to communicate with the rest of the system:
 ```java
 @Override
 public void registerForEvents(SystemEvents systemEvents) {
-SensorEvents accelerometerSensorEvents = systemEvents.getSensorEvents(SensorType.Accelerometer);
+SensorEvents sensorEvents = systemEvents.getSensorEvents(SensorType.Accelerometer);
 
-accelerometerSensorEvents.turnOnCommand.addHandler(new SensorDataListener<Void>() {
+sensorEvents.turnOnCommand.addHandler(new SensorDataListener<Void>() {
     @Override
     public void onSensorDataChanged(Void data) {
         //turn the accelerometer sensor on
     }
 });
 
-accelerometerSensorEvents.turnOffCommand.addHandler(new SensorDataListener<Void>() {
+sensorEvents.turnOffCommand.addHandler(new SensorDataListener<Void>() {
     @Override
     public void onSensorDataChanged(Void data) {
         //turn the accelerometer sensor off

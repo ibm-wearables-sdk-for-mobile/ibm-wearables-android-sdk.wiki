@@ -63,7 +63,7 @@ public void disconnect() {
 }
 ```
 
-* Override the `registerForEvents` function to update the system with new data from the device's sensors and any responses to the system's operations such as turning on/off a specific sensor.
+* Override the `registerForEvents` method to update the system with new data from the device's sensors and any responses to the system's operations such as turning on/off a specific sensor.
 
 The function `registerForEvents` receives a parameter of the type `SystemEvents`. Using this parameter you can obtain `SensorEvents` for a specific type of sensor. Each `SensorEvents` variable
 contains three registration points to communicate with the rest of the system:
@@ -73,21 +73,24 @@ contains three registration points to communicate with the rest of the system:
 3. `dataEvent` - Updates the system with new data that was received from the device
 
 **Example:** Register the accelerometer commands and data event 
-```swift
-override public func registerForEvents(systemEvents: SystemEvents){
-        
-        //get the accelerometer sensor events
-        let accelerometerDataEvents = systemEvents.getSensorEvents(.Accelerometer) 
-	
-        //register turn on operation
-        accelerometerDataEvents.turnOnCommand.addHandler { () -> () in
-            //code to turn the accelerometer on
-        }
-        
-        //register turn off operation
-        accelerometerDataEvents.turnOffCommand.addHandler { () -> () in
-            //code to turn the accelerometer off
-        }
+```java
+@Override
+public void registerForEvents(SystemEvents systemEvents) {
+SensorEvents accelerometerSensorEvents = systemEvents.getSensorEvents(SensorType.Accelerometer);
+
+accelerometerSensorEvents.turnOnCommand.addHandler(new SensorDataListener<Void>() {
+    @Override
+    public void onSensorDataChanged(Void data) {
+        //turn the accelerometer sensor on
+    }
+});
+
+accelerometerSensorEvents.turnOffCommand.addHandler(new SensorDataListener<Void>() {
+    @Override
+    public void onSensorDataChanged(Void data) {
+        //turn the accelerometer sensor off
+    }
+});
 }
 ```
 

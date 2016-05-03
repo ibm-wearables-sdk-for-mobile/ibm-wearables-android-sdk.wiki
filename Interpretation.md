@@ -33,7 +33,7 @@ public class SleepDetection extends BaseInterpretation {
         //Step 2: initialize the class using a custom interpretation name
         super("Sleep Detection");
     }
-
+    //this listener will be called every time the heart rate is changed
     SensorDataListener<HeartRateData> heartRateListener = new SensorDataListener<HeartRateData>() {
         @Override
         public void onSensorDataChanged(HeartRateData data) {

@@ -64,7 +64,7 @@ public class SleepDetection extends BaseInterpretation {
 }
 ```
 
-Once you have created your custom interpretation, you can register it as described in the previous section.
+Once you have created your custom interpretation, you can register in the system using the `controller`.
 
  **Example:** Using the custom `HighTemperatureDetection` interpretation class
  

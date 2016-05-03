@@ -21,7 +21,7 @@ classification.setListener(new InterpretationListener() {
             //Called once some gesture was detected
 
             if (name.equals("Hand Up")){
-              //...
+              //update your app...
             }
         }
     });
@@ -48,4 +48,14 @@ controller.registerInterpretation(classification)
 classification.loadGesture(ApplicationContext,"HandUp.js");
 classification.loadGesture(ApplicationContext,"HandDown.js");
 ```
- 
+
+At this point your application is ready to receive notification about detected gestures of the user.
+The final step for using the Classification is to connect to an Android Wear device and turn the needed sensors for the classification on.
+
+**Example:** Turn the classification sensors on
+```java
+
+//this method will turn the needed classification sensors on
+controller.turnClassificationSensorsOn();
+```
+

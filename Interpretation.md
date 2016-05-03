@@ -27,28 +27,41 @@ In this example the the new interpretation will be represented by the `SleepDete
 ```java 
 
 //Step 1: create class that extends BaseInterpretation
-class HighTemperatureDetection : BaseInterpretation {
-      
-      init(){
-          //Step 2: initialize the class using a custom interpretation name
-          super.init(interpretationName: "High Temperature Detection")
-      }
-     
-      //Step 3: register the interpretation to use the temperature sensor
-      override func registerForEvents(sensors: Sensors) {
-          //here you define that the interpretation will use only the temperature sensor
-          sensors.temperature.registerListener(temperatureDataChanged)
-      }
-     
-      //Step 4: implement the logic of the interpretation
-      func temperatureDataChanged(data:TemperatureData){
-          
-          //this method will be called every time the temperature is changed.
-          //here you decide how to act once the temperature data is changed
-          if (data.temperature > 80){
-              notifyResult()  //calls the interpretation listener
-          }
-      }
+public class SleepDetection extends BaseInterpretation {
+
+    public SleepDetection() {
+        //Step 2: initialize the class using a custom interpretation name
+        super("Sleep Detection");
+    }
+
+    SensorDataListener<HeartRateData> heartRateListener = new SensorDataListener<HeartRateData>() {
+        @Override
+        public void onSensorDataChanged(HeartRateData data) {
+            detectSleepingLogic(data);
+        }
+    };
+
+    //Step 3a: register the interpretation to use the heart rate sensor
+    @Override
+    public void registerForEvents(Sensors sensors) {
+
+        sensors.heartRate.registerListener(heartRateListener);
+    }
+
+    //Step 3b: unregister the interpretation from using the heart rate sensor
+    @Override
+    public void unregisterEvents(Sensors sensors) {
+        sensors.heartRate.unregisterListener(heartRateListener);
+    }
+
+    //Step 4: implement the logic of the interpretation
+    private void detectSleepingLogic(HeartRateData data){
+
+        //once the heart rate drops below 64 a notification will be send to the controller
+        if (data.hearRate < 64){
+            notifyResult("Sleeping heart rate was detected");
+        }
+    }
 }
 ```
 

@@ -54,7 +54,6 @@ The final step for using the Classification is to connect to an Android Wear dev
 
 **Example:** Turn the classification sensors on
 ```java
-
 //this method will turn the needed classification sensors on
 controller.turnClassificationSensorsOn();
 ```

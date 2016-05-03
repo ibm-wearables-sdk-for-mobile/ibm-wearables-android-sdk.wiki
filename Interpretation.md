@@ -44,7 +44,6 @@ public class SleepDetection extends BaseInterpretation {
     //Step 3a: register the interpretation to use the heart rate sensor
     @Override
     public void registerForEvents(Sensors sensors) {
-
         sensors.heartRate.registerListener(heartRateListener);
     }
 

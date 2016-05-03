@@ -69,6 +69,7 @@ Once you have created your custom interpretation, you can register in the system
 Registering interpretation
 ==========================================
 
+
 The registration of the interpretation class can be achieved using a single call to the 'registerInterpretation' method of the 'MobileEdgeController'.
 
 To receive notification about the detection of the interpretation, you will need to register a listener for the interpretation. To register the listener use 'setListener' method of your interpretation.

@@ -1,5 +1,5 @@
 # Overview
-By Default MobileEdge provided a connecter to all the Android Waer devices. However if you want to utilize a Wearable Device with no provided connector, you can use the SDK to create your own.
+By Default MobileEdge provided a connecter to all the Android Wear devices. However if you want to utilize a Wearable Device with no provided connector, you can use the SDK to create your own.
 
 # How to create a custom connector
 Each new connector must extend the base `DeviceConnector` class.
@@ -76,16 +76,16 @@ contains three registration points to communicate with the rest of the system:
 ```java
 @Override
 public void registerForEvents(SystemEvents systemEvents) {
-SensorEvents sensorEvents = systemEvents.getSensorEvents(SensorType.Accelerometer);
+SensorEvents accelerometerSensorEvents = systemEvents.getSensorEvents(SensorType.Accelerometer);
 
-sensorEvents.turnOnCommand.addHandler(new SensorDataListener<Void>() {
+accelerometerSensorEvents.turnOnCommand.addHandler(new SensorDataListener<Void>() {
     @Override
     public void onSensorDataChanged(Void data) {
         //turn the accelerometer sensor on
     }
 });
 
-sensorEvents.turnOffCommand.addHandler(new SensorDataListener<Void>() {
+accelerometerSensorEvents.turnOffCommand.addHandler(new SensorDataListener<Void>() {
     @Override
     public void onSensorDataChanged(Void data) {
         //turn the accelerometer sensor off

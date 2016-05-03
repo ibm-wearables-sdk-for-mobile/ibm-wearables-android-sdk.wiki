@@ -37,37 +37,15 @@ controller.registerInterpretation(classification)
 
 * Load your `.js` gesture recognition algorithm files to the classification algorithm:
 
-  Use the function named `loadGesturesByNames` to load all the gesture recognition algorithm files you want to utilize in your app.
+  Use `loadGesture` method to load all the gesture recognition algorithm files you want to detect in your app.
 
-**Example:** Load the gesture by names 
-```swift
-//provide the gesture names without the .js extension 
+**Example:** Load the gesture algorithm files 
+```java
+
 //if for example you have two gestures HandUp.js and HandDown.js 
-//then you should create an array ["HandUp","HandDown"] 
-let allGestures = ["gesture_file_name_1","gesture_file_name_2"] 
+//then you should load both the gestures data into the classification
 
-classification.loadGesturesByNames(allGestures)
+classification.loadGesture(ApplicationContext,"HandUp.js");
+classification.loadGesture(ApplicationContext,"HandDown.js");
 ```
-
-
-
-
-* Set custom threshold values
-
-  If you have modified the default threshold values during your testing phase, you will need to update those values also in your application.
-
-   For the following example lets say you want to set a threshold value of 1.54 to a gesture named "HandUp".
-
-**Example:** Set non-default threshold value to a specific gesture
-```swift
-var thresholdValues = Dictionary<String,Double>()
-        
-//set the value for "HandUp" gesture
-thresholdValues["HandUp"] = 1.54
-
-//update the classification with custom values
-classification.setSensitivity(thresholdValues)
-
-```
-
  

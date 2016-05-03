@@ -94,18 +94,18 @@ accelerometerSensorEvents.turnOffCommand.addHandler(new SensorDataListener<Void>
 }
 ```
 
-Usually you will want to save the `accelerometerDataEvents` to trigger updates about newly received data from the accelerometer sensor of your device.
+Usually you will want to save the `accelerometerSensorEvents` to trigger updates about newly received data from the accelerometer sensor of your device.
 
-Let's suppose your implementation has a function  callback (for example `onAccelerometerDataChanged`) for when the accelerometer data from your device changes. This function should trigger updates about the newly received data using the `accelerometerDataEvents.dataEvent.trigger` function.
+Let's suppose your implementation has a function  callback (for example `onAccelerometerDataChanged`) for when the accelerometer data from your device changes. This function should trigger updates about the newly received data using the `accelerometerSensorEvents.dataEvent.trigger` method.
 
  **Example:** Trigger updates about changes in the accelerometer sensor data 
-```swift
+```java
 //this is private function in your custom implementation, make sure this function
 //is called every time accelerometer data of your device changes 
-func onAccelerometerDataChanged(rawData:AnyObject){
+func onAccelerometerDataChanged(Object rawData){
 
-     //instance will hold the accelerometer data in system format
-     let accelerometerData = AccelerometerData()
+     //this instance will hold the accelerometer data in system format
+     AccelerometerData accelerometerData = AccelerometerData()
         
      //convert your raw data to systems data units
      accelerometerData.x = //get the x value from your 'rawData' parameter
@@ -113,6 +113,6 @@ func onAccelerometerDataChanged(rawData:AnyObject){
      accelerometerData.z = //get the z value from your 'rawData' parameter
      
      //trigger event about the change in the accelerometer data
-     accelerometerDataEvents.dataEvent.trigger(accelerometerData)
+     accelerometerSensorEvents.dataEvent.trigger(accelerometerData)
 }
 ```

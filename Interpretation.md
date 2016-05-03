@@ -64,20 +64,30 @@ public class SleepDetection extends BaseInterpretation {
 }
 ```
 
-Once you have created your custom interpretation, you can register in the system using the `controller`.
+Once you have created your custom interpretation, you can register in the system using the `MobileEdgeController`.
 
 Registering interpretation
 ==========================================
 
- **Example:** Using the custom `HighTemperatureDetection` interpretation class
+The registration of the interpretation class can be achieved using a single call to the 'registerInterpretation' method of the 'MobileEdgeController'.
+
+To receive notification about the detection of the interpretation, you will need to register a listener for the interpretation. To register the listener use 'setListener' method of your interpretation.
+
+ **Example:** registering the custom `SleepDetection` interpretation class
  
-```swift
-//create a new instance of the 'HighTemperatureDetection' class 
-//and register it with the listener function 'highTemperatureDetected'   
-controller.registerInterpretation(HighTemperatureDetection(), withListener: highTemperatureDetected)
-  
-//this function will be called once the temperature of the device exceeds 80°F
-func highTemperatureDetected(additonalInfo: AnyObject!) {
-     print("The temperature of the device exceeds 80°F")
-}
+```java
+//create a new instance of the 'SleepDetection' class
+SleepDetection sleepDetection = new SleepDetection();
+
+//register listener where you can react to the interpretation detection.
+sleepDetection.setListener(new InterpretationListener() {
+    @Override
+    public void onInterpretationDetected(String name, Object additionalInfo) {
+        //Will be called each time sleeping is detected.
+        //You should implement your logic here (UI update, send data to server...)
+    }
+});
+
+//register the interpretation in the system
+controller.registerInterpretation(sleepDetection);
 ```

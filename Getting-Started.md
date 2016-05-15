@@ -3,7 +3,14 @@ Using the Demo Application
 
 The demo application contains an end-to-end representative example of using IBM MobileEdge for connecting to Android Wear device and displaying its sensors data. It is strongly recommended that you try this app and go over its source code before you start developing your app.
 
-TODO: additional explanation
+To execute the demo application follow the next steps
+
+1. Run the `demo-wear` module of the project. This module contains simple android wear activity that you can extend with custom content
+2. Run the `demo-mobile` module of the project. This module contains mobile application that connect to the service of the wear module and get the data from the watch.
+
+
+
+
 
 MobileEdge Controller
 -----------------------

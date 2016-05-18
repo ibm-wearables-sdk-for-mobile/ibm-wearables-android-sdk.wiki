@@ -24,7 +24,7 @@ A more detailed how-to video is available at: https://youtu.be/rR6rM7A8ouo
 
 How it works
 --------------------
-First, you use our GREAT (Gesture REcording And Testing) app to record a set of repeating movements. The recording is then sent to our cloud service that analyses the recording and sends back an algorithm for identifying the recorded movement. You may use our app also for testing and fine-tuning the algorithm. When you are satisfied with the results, you can download the algorithm and make it part of the app you build.
+First, you use our recording application to record a set of repeating movements. The recording is then sent to our cloud service that analyses the recording and sends back an algorithm for identifying the recorded movement. You may use our app also for testing and fine-tuning the algorithm. When you are satisfied with the results, you can download the algorithm and make it part of the app you build.
 
 
 What to expect

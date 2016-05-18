@@ -81,16 +81,3 @@ Perform a gesture the way you recorded it.
 
 When a gesture is recognized it is shown at the top of the screen together its likelihood score (which indicates  the level of certainty in identifying the gesture).
 A recognized gesture is shown for a few seconds.
-
-#### Advanced mode
-Click **advanced** if you want to get more visibility and control when you fine-tune your solution.
-
-The table at the bottom of the screen shows all the other gestures the algorithm currently 'suspects', together with some of their parameters:
-* Score - an indication to the 'quality' of the gesture  performed.
-* Threshold - this parameter 'protects' you from false-positives. Even if the likelihood of the recognition is high, the score must be higher than the threshold to assure the recognition is not result of noise.
-
-These gestures are not recognized either because their likelihood score is too low or because their score is lower than the defined threshold.
-
-The default threshold for each gesture is suggested by the algorithm. If you are certain you've performed a gesture and its score appears to be lower than its threshold, you may consider lowering the threshold for that gesture. Be careful as too low a threshold may lead to false-positive recognitions.
-
-_Tip: If you are at rest and a gesture is shown with a significant score, it might be because, while recording, you either hesitated before starting the movement or waited after you finished and before you tapped the **End** button. Consider deleting the gesture and recording it again._

@@ -14,7 +14,7 @@ The SDK contains of two `aar` files that you should include in your project. Fir
 
 
 
-#### Using the SDK in `mobile` module
+#### Using the SDK in `wear` module
 
 
 

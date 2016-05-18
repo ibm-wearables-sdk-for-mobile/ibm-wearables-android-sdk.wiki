@@ -10,11 +10,11 @@ https://developer.android.com/training/wearables/apps/creating.html#CreateProjec
 The SDK contains of two `aar` files that you should include in your project. First aar file is for the `mobile` module that contains all the API, the second `aar` file is for the `wear` module that contains service for collecting sensor data from android wear device.
 
 
-#### Using the SDK in `mobile` module
+#### Add dependancy to the SDK in `mobile` module
 
 
 
-#### Using the SDK in `wear` module
+#### Add dependancy to the SDK in `wear` module
 
 
 

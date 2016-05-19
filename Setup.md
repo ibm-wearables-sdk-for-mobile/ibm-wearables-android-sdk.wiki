@@ -27,7 +27,9 @@ Open the `build.gradle`file of your `mobile` module and update it with the follo
 
 
 Copy the following files to the libs folder of your `mobile` module.
+
 1. https://github.com/ericwlange/AndroidJSCore/releases/download/2.0/AndroidJSCore-2.0-release.aar
+
 2. 
 
 
@@ -46,4 +48,5 @@ Open the `build.gradle`file of your `wear` module and update it with the followi
     }
 
 Copy the following files to the libs folder of your `mobile` module.
+
 1. 

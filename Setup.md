@@ -11,10 +11,39 @@ The SDK contains of two `aar` files that you should include in your project. Fir
 
 
 #### Add dependancy to the SDK in `mobile` module
+Open the `build.gradle`file of your `mobile` module and update it with the following lines:
+`build.gradle`:
 
+    repositories {
+        flatDir {
+            dirs 'libs'
+        }
+    }
+
+    dependencies {
+        compile(name: 'AndroidJSCore-2.0-release', ext: 'aar')
+        compile(name: 'mobileedge-mobile', ext: 'aar')
+    }
+
+
+Copy the following files to the libs folder of your `mobile` module.
+1. https://github.com/ericwlange/AndroidJSCore/releases/download/2.0/AndroidJSCore-2.0-release.aar
+2. 
 
 
 #### Add dependancy to the SDK in `wear` module
+Open the `build.gradle`file of your `wear` module and update it with the following lines:
+`build.gradle`:
 
+    repositories {
+        flatDir {
+            dirs 'libs'
+        }
+    }
 
+    dependencies {
+        compile(name: 'mobileedge-wear', ext: 'aar')
+    }
 
+Copy the following files to the libs folder of your `mobile` module.
+1. 

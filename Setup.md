@@ -47,6 +47,6 @@ Open the `build.gradle`file of your `wear` module and update it with the followi
         compile(name: 'mobileedge-wear', ext: 'aar')
     }
 
-Copy the following files to the libs folder of your `mobile` module.
+Copy the following files to the libs folder of your `wear` module.
 
 1. https://github.com/ibm-wearables-sdk-for-mobile/ibm-wearables-android-sdk/releases/download/1.0pre1/mobileedge-wear.aar

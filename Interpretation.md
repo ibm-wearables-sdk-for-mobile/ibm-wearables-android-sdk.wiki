@@ -1,8 +1,8 @@
 # Overview
-Data interpretation is the process that turns raw data collected from the Wearable Devices into insights about the user's current situation, context, activity, mood and more.
+Data interpretation is the process that turns raw data collected from the Wearable Devices into insights about the user's current situation, context, activity, mood, and more.
 
-After you've successfully connected to the device and managed to get the necessary data, the next step would usually be interpreting that data.
-Data Interpretation requires the utilization of an interpretation algorithm. 
+After you've successfully connected to the device and managed to get the necessary data,  typically, the next step would  be interpreting that data.
+Data interpretation requires the utilization of an interpretation algorithm. 
 
 
 Defining a custom interpretation algorithm

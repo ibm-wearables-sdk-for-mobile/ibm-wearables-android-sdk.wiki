@@ -6,15 +6,15 @@ Connecting to a device
 
 To connect to a Wearable Device, simply create an instance of the device's class and call the `connect` method of the controller.
 
-**Example:** Start the connection process to Android Wear device
+**Example:** Start the connection process to Android Wear device.
 ```java
-controller.connect(Context, new AndroidWear())
+controller.connect(Context, new AndroidWear());
 ```
 
 You can receive updates about connection status to any class that implements `ConnectionStatusListener`.
 
 
-**Example:** Connecting to a device and handling the connection status	 
+**Example:** Connecting to a device and handling the connection status.	 
   
 
 
@@ -72,16 +72,16 @@ To start receiving the sensor data you should follow the following steps:
 
 Sensor types are chosen through the `sensors` variable of the <tt>MobileEdgeController</tt>.
 
-The user-defined listener function will be called every time the sensor's data is changed.
+The user-defined listener function will be called every time the sensor's data changes.
 
 *Note: Use the* `getSupportedSensors` *function to get a list of supported sensors for each device.*
  
-**Example:** Register a listener for the accelerometer sensor
+**Example:** Register a listener for the accelerometer sensor.
 ```java 
 
 //register the listener function using the controller
 controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<AccelerometerData>() {
-     //this method will be called each time accelerometer data is changed
+     //this method will be called each time accelerometer data changes
      @Override
      public void onSensorDataChanged(AccelerometerData data) {
             //handle the accelerometer data change
@@ -93,7 +93,7 @@ controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<
 *Note: You can register more that one listener for each type of sensor.*
 
 
-**Example:** Register two different listeners for the accelerometer sensor
+**Example:** Register two different listeners for the accelerometer sensor.
 ```java 
 //register the first listener
 controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<AccelerometerData>() {
@@ -109,7 +109,7 @@ controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<
 controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<AccelerometerData>() {
     @Override
     public void onSensorDataChanged(AccelerometerData data) {
-        //send the data to remote service
+        //send the data to a remote service
     }
 });
 ```
@@ -117,12 +117,12 @@ controller.sensors.accelerometer.registerListener(new SensorDataUpdatedListener<
 Once you have registered all the listeners to the sensors you are interested in, you can connect to the device and turn the sensors on. The listeners' functions will then start to receive data.
 
 
-**Example:** Turn the accelerometer sensor on
+**Example:** Turn the accelerometer sensor on.
 ```java 
- controller.sensors.accelerometer.on()
+ controller.sensors.accelerometer.on();
 ```
 
-**Example:** Entire flow of connecting to the device and receiving accelerometer data
+**Example:** A complete flow connects to the device and receives accelerometer data.
 ```java 
 public class MainActivity extends Activity implements ConnectionStatusListener{
 
@@ -136,7 +136,7 @@ public class MainActivity extends Activity implements ConnectionStatusListener{
 
         controller.setConnectionListener(this);
 
-        //connect to android wear device
+        //connect to an Android Wear device
         controller.connect(this,androidWear);
 
 

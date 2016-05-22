@@ -31,7 +31,7 @@ Copy the following files to the `libs` folder of the `mobile` module.
 
 1. https://github.com/ericwlange/AndroidJSCore/releases/download/2.0/AndroidJSCore-2.0-release.aar
 
-2. https://github.com/ibm-wearables-sdk-for-mobile/ibm-wearables-android-sdk/releases/download/1.0pre1/mobileedge-mobile.aar
+2. https://github.com/ibm-wearables-sdk-for-mobile/ibm-wearables-android-sdk/releases/download/1.0pre2/mobileedge-mobile.aar
 
 
 #### Adding the dependancy to the SDK in the `wear` module.
@@ -50,4 +50,4 @@ Open the `build.gradle` file of your `wear` module and update it with the follow
 
 Copy the following files to the `libs` folder of your `wear` module.
 
-1. https://github.com/ibm-wearables-sdk-for-mobile/ibm-wearables-android-sdk/releases/download/1.0pre1/mobileedge-wear.aar
+1. https://github.com/ibm-wearables-sdk-for-mobile/ibm-wearables-android-sdk/releases/download/1.0pre2/mobileedge-wear.aar

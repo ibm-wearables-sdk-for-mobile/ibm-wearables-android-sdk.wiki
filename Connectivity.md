@@ -14,7 +14,7 @@ controller.connect(Context, new AndroidWear());
 You can receive updates about connection status to any class that implements `ConnectionStatusListener`.
 
 
-**Example:** Connecting to a device and handling the connection status.	 
+**Example:** Connect to a device and handle the connection status.	 
   
 
 

@@ -21,6 +21,7 @@ A short overview video is available at: https://youtu.be/LMQi5syT7bU
 
 A more detailed how-to video is available at: https://youtu.be/rR6rM7A8ouo
 
+<i> note: these videos show the iOS app. The Android app works in a similar way.
 
 How it works
 --------------------

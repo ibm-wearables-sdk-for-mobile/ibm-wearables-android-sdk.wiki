@@ -1,13 +1,13 @@
-# What SDK does
+# What the SDK does
 ## Device Connectivity
 
-Connectivity layer to Bluetooth Smart (also known as Bluetooth Low Energy or BLE) devices, Easy retrieving of the raw data of the devices sensors.
-
-Currently All Android Wear devices are supported.
+ - Provides a connectivity layer for Bluetooth Smart (also known as Bluetooth Low Energy or BLE) devices.
+ - Facilitates easy retrieval of raw data from the devices sensors.
+ - Currently all Android Wear devices are supported.
 
 ## Data Interpretation
 
-Utilize the SDK to build a custom interpretation algorithms in order to identify different types of user and environment behavior.
+Utilize the SDK to build custom interpretation algorithms in order to identify different types of user and environment behavior.
 
 ## Gesture Recognition	
 Uses a cloud service to analyze a recorded flow of data and generate an algorithm for identifying when the recorded gesture takes place.

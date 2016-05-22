@@ -10,7 +10,7 @@ https://developer.android.com/training/wearables/apps/creating.html#CreateProjec
 The SDK contains the two `aar` files that you must include in your project. First `aar` file is for the `mobile` module that contains the entire API, the second `aar` file is for the `wear` module that contains a service for collecting sensor data from the Android Wear device.
 
 
-#### Add dependancy to the SDK in `mobile` module
+#### Add dependancy to the SDK in the `mobile` module
 Open the `build.gradle` file of your `mobile` module and update it with the following lines:
 `build.gradle`:
 
@@ -26,14 +26,14 @@ Open the `build.gradle` file of your `mobile` module and update it with the foll
     }
 
 
-Copy the following files to the `libs` folder of your `mobile` module.
+Copy the following files to the `libs` folder of the `mobile` module.
 
 1. https://github.com/ericwlange/AndroidJSCore/releases/download/2.0/AndroidJSCore-2.0-release.aar
 
 2. https://github.com/ibm-wearables-sdk-for-mobile/ibm-wearables-android-sdk/releases/download/1.0pre1/mobileedge-mobile.aar
 
 
-#### Add a dependancy to the SDK in `wear` module.
+#### Add a dependancy to the SDK in the `wear` module.
 Open the `build.gradle`file of your `wear` module and update it with the following lines:
 `build.gradle`:
 

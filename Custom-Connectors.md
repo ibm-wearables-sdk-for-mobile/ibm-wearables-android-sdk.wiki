@@ -97,7 +97,7 @@ To create a custom connector follow these steps:
 
 Usually you will want to save the `accelerometerSensorEvents` to trigger updates about newly received data from the accelerometer sensor of your device.
 
-Let's suppose your implementation has a function  callback (for example `onAccelerometerDataChanged`) to update accelerometer data when your device changes. This function should trigger updates about the newly received data using the `accelerometerSensorEvents.dataEvent.trigger` method.
+Let's suppose your implementation has a function  callback (for example `onAccelerometerDataChanged`) to update accelerometer data when your device data changes. This function should trigger updates about the newly received data using the `accelerometerSensorEvents.dataEvent.trigger` method.
 
  **Example:** Trigger updates about changes in the accelerometer sensor data.
 ```java

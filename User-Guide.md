@@ -41,7 +41,7 @@ Using the application
 The app contacts a web service to generate the gesture recognition algorithm for your recorded movements. To use it, you need to obtain your free activation code at http://wearables.mybluemix.net/.
 
 #### Recording a gesture
-Tap the 'ADD GESTURE' button to record your gesture. Fill-in a name and tap **Start Recording**.
+Tap the **ADD GESTURE** button to record your gesture. Fill-in a name and tap **Start Recording**.
 
 
 <img src="https://cloud.githubusercontent.com/assets/13234255/15353743/1a5250c8-1cf3-11e6-8a10-9bb7a0162043.png" width="250">

@@ -1,4 +1,4 @@
-The recording application provides you with a url to download a `.js` gesture recognition algorithm file. Download the file and follow the following steps to integrate it into your application.
+The recording application provides you with a url to download a `.js` gesture recognition algorithm file. Download the file and follow the following steps to integrate it into your application. 
 
 
 1. Copy the `.js` file into your project.

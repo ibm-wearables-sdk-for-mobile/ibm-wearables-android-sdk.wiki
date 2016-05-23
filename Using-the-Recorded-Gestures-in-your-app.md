@@ -26,7 +26,7 @@ The recording application provides you with a url to download a `.js` gesture re
         }
      });
 ```
-1. Register the classification using the controller.
+1. Register the `Classification` class instance using the controller.
 
  **Example:** Register a new instance of `Classification` class. 
  ```java

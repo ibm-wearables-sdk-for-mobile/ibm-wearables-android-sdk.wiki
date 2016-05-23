@@ -52,7 +52,7 @@ The recording application provides you with a url to download a `.js` gesture re
 At this point your application is ready to receive notifications about detected gestures of the user.
 The final step for using app is to connect to an Android Wear device and turn on the required sensors.
 
-**Example:** Turn the classification sensors on
+**Example:** Turn the classification sensors on.
 ```java
 //this method will turn the required classification sensors on
 controller.turnClassificationSensorsOn();

@@ -16,14 +16,14 @@ To create a new interpretation class, follow these steps:
 3. Register listeners for the sensors required by your interpretation.
 4. Implement the logic of the interpretation.
 
-## Example: Identifying when user goes to sleep ##
+**Example:** Identify when a user goes to sleep.
 
 In this example, we will create a simple algorithm that identifies a situation of sleeping (for simplicity, let's say user considered sleeping when his heart rate dropped below 64 beats per minute).
 
 In this example the the new interpretation will be represented by the `SleepDetection` class.
 
 
-**Example:** Create the `SleepDetection` class
+**Example:** Create the `SleepDetection` class.
 ```java 
 
 //Step 1: create class that extends BaseInterpretation
@@ -66,7 +66,7 @@ public class SleepDetection extends BaseInterpretation {
 
 Once you have created your custom interpretation, you can register in the system using the `MobileEdgeController`.
 
-Registering interpretation
+Registering an interpretation
 ==========================================
 
 
@@ -74,7 +74,7 @@ The registration of the interpretation class can be achieved using a single call
 
 To receive notification about the detection of the interpretation, you will need to register a listener for the interpretation. To register the listener use 'setListener' method of your interpretation.
 
- **Example:** Registering the custom `SleepDetection` interpretation class
+ **Example:** Register the custom `SleepDetection` interpretation class.
  
 ```java
 //create a new instance of the 'SleepDetection' class

@@ -26,7 +26,7 @@ The recording application provides you with a url to download a `.js` gesture re
         }
      });
 ```
-1. Register the `Classification` class instance using the controller.
+1. Register the classification using the controller.
 
  **Example:** Register a new instance of `Classification` class. 
  ```java
@@ -35,7 +35,7 @@ The recording application provides you with a url to download a `.js` gesture re
  controller.registerInterpretation(classification);
  ```
 
-1. Load your `.js` gesture recognition algorithm files to the classification algorithm:
+1. Load your `.js` gesture recognition algorithm files to the classification algorithm.
 
   Use `loadGesture` method to load all the gesture recognition algorithm files you want to detect in your app.
 

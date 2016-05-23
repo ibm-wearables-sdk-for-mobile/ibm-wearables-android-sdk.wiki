@@ -50,7 +50,7 @@ Make sure you are ready to start performing the gesture. There is a 3-second del
 
 _Tip: you must start your movement exactly when recording begins. Otherwise, the system may consider the gap period prior to the gesture as part of the gesture itself, leading to unexpected results._
 
-_TIP: A gesture should take up to 3 seconds to complete, ideally 1 to 2 seconds._
+_Tip: A gesture should take up to 3 seconds to complete, ideally 1 to 2 seconds._
 
 A gesture should be clear and distinctive and at the same time natural and ordinary. Avoid highly delicate movements and 'robotic', unnatural movements.
 

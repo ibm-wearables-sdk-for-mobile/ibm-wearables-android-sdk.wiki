@@ -70,9 +70,9 @@ Registering an interpretation
 ==========================================
 
 
-The registration of the interpretation class can be achieved using a single call to the 'registerInterpretation' method of the 'MobileEdgeController'.
+The registration of the interpretation class can be achieved using a single call to the `registerInterpretation` method of the `MobileEdgeController`.
 
-To receive notification about the detection of the interpretation, you will need to register a listener for the interpretation. To register the listener use 'setListener' method of your interpretation.
+To receive notification about the detection of the interpretation, you will need to register a listener for the interpretation. To register the listener use `setListener` method of your interpretation.
 
  **Example:** Register the custom `SleepDetection` interpretation class.
  

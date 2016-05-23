@@ -69,9 +69,9 @@ To create a custom connector follow these steps:
  The function `registerForEvents` receives a parameter of the type `SystemEvents`. Using this parameter you can obtain  `SensorEvents` for a specific type of sensor. Each `SensorEvents` variable
  contains three registration points to communicate with the rest of the system:
 
-  1. `turnOnCommand` - Registers the listener for turning the sensor on 
-  2. `turnOffCommand` - Registers the listener for turning the sensor off 
-  3. `dataEvent` - Updates the system with new data that was received from the device
+  1. `turnOnCommand` - Registers the listener for turning the sensor on. 
+  2. `turnOffCommand` - Registers the listener for turning the sensor off. 
+  3. `dataEvent` - Updates the system with new data that was received from the device.
 
  **Example:** Register the accelerometer commands and data event.
  ```java

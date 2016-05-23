@@ -13,7 +13,7 @@ The SDK contains the two `aar` files that you must include in your project. The 
 
 #### Adding the dependancy to the SDK in the `mobile` module
 Open the `build.gradle` file of your `mobile` module and update it with the following lines:
-`build.gradle`:
+
 
     repositories {
         flatDir {
@@ -36,7 +36,7 @@ Copy the following files to the `libs` folder of the `mobile` module.
 
 #### Adding the dependancy to the SDK in the `wear` module.
 Open the `build.gradle` file of your `wear` module and update it with the following lines:
-`build.gradle`:
+
 
     repositories {
         flatDir {

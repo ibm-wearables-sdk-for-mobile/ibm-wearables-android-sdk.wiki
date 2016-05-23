@@ -1,4 +1,4 @@
-The steps described in previous sections are usually enough in order get you to the level of a working demo. You may, however, not be satisfied with the success rate:  gestures are recognized most of the time but that might not be enough for a real world solution.
+The steps described in previous sections are usually enough in order get you to the level of a working demo. You may, however, not be satisfied with the success rate: although gestures are recognized most of the time, this may not be sufficient for a real world solution.
 
 The main reason for this is the inconsistent nature of the way gestures are normally performed. The characteristics of gestures are influenced by many factors such as: how fast we do it, the size of our arm, your posture, etc. Consequently, even a simple movement, such as raising our hand may vary significantly.
 

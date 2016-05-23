@@ -1,5 +1,5 @@
 # Overview
-By Default MobileEdge provides a connecter to any Android Wear device. However if you want to utilize a different type of Wearable Device, you may utilize the SDK to create your own connector.
+By default MobileEdge provides connecters to all Android Wear devices. However if you want to utilize a different type of Wearable Device, you may utilize the SDK to create your own connector.
 
 # How to create a custom connector
 Each new connector must extend the base `DeviceConnector` class.

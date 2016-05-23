@@ -21,7 +21,7 @@ A short overview video is available at: https://youtu.be/LMQi5syT7bU
 
 A more detailed how-to video is available at: https://youtu.be/rR6rM7A8ouo
 
-<i> note: these videos show the iOS app. The Android app works in a similar way.
+**Note:** These videos demonstrate the iOS app. The Android app works in a similar way.
 
 How it works
 --------------------
@@ -38,7 +38,7 @@ As this is not an officially released product, and as improvements are underway,
 Using the application
 --------------------
 #### Activation
-The app contacts a web service to generate the gesture recognition algorithm for your recorded movements. To use it, you need to obtain your free activation code at http://wearables.mybluemix.net/
+The app contacts a web service to generate the gesture recognition algorithm for your recorded movements. To use it, you need to obtain your free activation code at http://wearables.mybluemix.net/.
 
 #### Recording a gesture
 Tap the 'ADD GESTURE' button to record your gesture. Fill-in a name and tap **Start Recording**.
@@ -46,9 +46,9 @@ Tap the 'ADD GESTURE' button to record your gesture. Fill-in a name and tap **St
 
 <img src="https://cloud.githubusercontent.com/assets/13234255/15353743/1a5250c8-1cf3-11e6-8a10-9bb7a0162043.png" width="250">
 
-Make sure you are ready to start performing the gesture. There is  a 3 second delay before recording begins.
+Make sure you are ready to start performing the gesture. There is a 3-second delay before recording begins.
 
-_Tip: you must start your movement exactly when recording begins. Otherwise, the system may consider the 'resting' period prior to the gesture as part of the gesture itself, leading to unexpected results._
+_Tip: you must start your movement exactly when recording begins. Otherwise, the system may consider the gap period prior to the gesture as part of the gesture itself, leading to unexpected results._
 
 _TIP: A gesture should take up to 3 seconds to complete, ideally 1 to 2 seconds._
 
@@ -58,7 +58,7 @@ When you've completed the gesture, tap the **End** button.
 
 <img src="https://cloud.githubusercontent.com/assets/13234255/15353742/1a3a699a-1cf3-11e6-86ee-c743c8b1269f.png" width="250">
 
-_Tip: Be ready to tap **End** exactly when the gesture is completed. Again, being late may lead to unfavorable results. Train yourself a few times or consider asking somebody tap the button for you._
+_Tip: Be ready to tap **End** exactly when the gesture is completed. Again, any delay may lead to unfavorable results. Train yourself a few times or consider asking somebody tap the button for you._
 
 Your gesture will now be validated to make sure it has been captured appropriately.
 

@@ -80,5 +80,5 @@ Perform a gesture the way you recorded it.
 <img src="https://cloud.githubusercontent.com/assets/13234255/15353741/1a16b36a-1cf3-11e6-83ad-4b00bed27b11.png" width="250">
 
 
-When a gesture is recognized it is shown at the top of the screen together its likelihood score (which indicates  the level of certainty in identifying the gesture).
+When a gesture is recognized it is shown at the top of the screen together its likelihood score (which indicates  the   confidence level for identifying the gesture).
 A recognized gesture is shown for a few seconds.

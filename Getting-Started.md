@@ -42,13 +42,13 @@ controller.connect(Context, new AndroidWear()); //start connection to the watch
 
 #### Reading sensor data
 To read the sensor's data from your device you must use the `sensors` variable of the  
-`MobileEdgeController`. It will allow you to register notifications about data changes in a way similar to all the devices.
+`MobileEdgeController` class. It will allow you to register notifications about data changes in a way similar for all devices.
 
 
 #### Interpretation of the data
 Usually after your successful connection to a device, you want to receive notifications when 
 the interpretation of the sensor's data changes (for example, dramatic increases in heart rate, temperature decreasing below a specified threshold, etc..).
-IBM `MobileEdge` allows you to create and register custom logic classes (called `Interpretations`) that notify you about a variety of recognized data changes. 
+IBM MobileEdge allows you to create and register custom logic classes (called `Interpretations`) that notify you about a variety of recognized data changes. 
 
 
 For more information about the API of the controller see the following sections.

@@ -34,7 +34,7 @@ The `MobileEdgeController` manages the connection flow to the device for you.
 The main use of the connection is a single function called `connect`. This function receives
 a device-based class (called `Connector`) that is responsible for the connection to a specific device.
 
-**Example:** Connecting to an Android wear device 
+**Example:** Connect to an Android wear device. 
 ```java
 controller.connect(Context, new AndroidWear()); //start connection to the watch
 ```

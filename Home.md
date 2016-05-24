@@ -3,7 +3,7 @@
 
  - Provides a connectivity layer for Bluetooth Smart (also known as Bluetooth Low Energy or BLE) devices.
  - Facilitates easy retrieval of raw data from the devices sensors.
- - Currently, Android Wear devices are supported. You may however utilize the SDK to develop your own connector to a different type of device.
+ - Currently, Android Wear devices are supported. You may however utilize the SDK to develop your own connector to a different type of  Bluetooth Smart  device.
 
 ## Data Interpretation
 

@@ -34,7 +34,7 @@ Copy the following files to the `libs` folder of the `mobile` module.
 2. https://github.com/ibm-wearables-sdk-for-mobile/ibm-wearables-android-sdk/releases/download/1.0pre2/mobileedge-mobile.aar
 
 
-#### Adding the dependancy to the SDK in the `wear` module.
+#### Adding the dependancy to the SDK in the `wear` module
 Open the `build.gradle` file of your `wear` module and update it with the following lines:
 
 

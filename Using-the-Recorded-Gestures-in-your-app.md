@@ -3,7 +3,7 @@ The recording application provides you with a url to download a `.js` gesture re
 
 1. Copy the `.js` file into your project.
 
-  It is recommended to copy the `.js` to the assets folder of your project.
+  It is recommended to copy the `.js` file to the assets folder of your project.
 
 
 1. Create an instance of the `Classification` class, and set a listener to get notifications when a specific gesture is  detected.

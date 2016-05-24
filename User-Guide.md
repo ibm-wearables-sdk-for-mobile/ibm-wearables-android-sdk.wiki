@@ -30,9 +30,9 @@ First, use our recording application to record a set of repeating movements. The
 
 What to expect
 --------------------
-You are getting the opportunity to experience an emerging technology that is still under development.
+This is an opportunity to experience an emerging technology that is still under development.
 
-As this is not an officially released product, and as improvements are underway, your experience might still not be ideal. However, after some iterations and fine-tuning, you should be able to achieve useful outcomes.
+As this is not an officially released product, and as improvements are under way, your experience might still not be ideal. However, after a few iterations and some fine-tuning, you should be able to achieve useful outcomes.
 
 
 Using the application

@@ -20,7 +20,7 @@ To create a custom connector follow these steps:
   }
   ```
 
-1. Override the `getSupportedSensors` method to return all the sensor types that the new device supports.
+1. Override the `getSupportedSensors` method to return all the sensor types supported by the new device.
 
   **Example:** Return the list of supported devices.
   ```java
@@ -38,7 +38,7 @@ To create a custom connector follow these steps:
 
 1. Override the `connect` function. This will allow you to connect to your device.
 
- **Note:** Each connection process should end with notifying about the connection status
+ **Note:** Each connection process should end with reporting the connection status
  (by calling to `updateConnectionStatus` method).
 
  **Example:** Connect to a custom device.

@@ -6,7 +6,7 @@ Connecting to a device
 
 To connect to a Wearable Device, simply create an instance of the device's class and call the `connect` method of the controller.
 
-**Example:** Start the connection process to Android Wear device.
+**Example:** Start the connection process to an Android Wear device.
 ```java
 controller.connect(Context, new AndroidWear());
 ```
@@ -70,7 +70,7 @@ To start receiving the sensor data you should follow the following steps:
 2. Register a listener to a specific sensor.
 3. Turn the specific sensor on.
 
-Sensor types are chosen through the `sensors` variable of the <tt>MobileEdgeController</tt>.
+Sensor types are chosen through the `sensors` variable of the `MobileEdgeController` class.
 
 The user-defined listener function will be called every time the sensor's data changes.
 

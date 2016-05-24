@@ -19,7 +19,7 @@ Uses a cloud service to analyze a recorded flow of data and generate an algorith
 
 The repository contains the following components:
 
-##### Android Wear SDK (mobileedge-mobile and mobileedge-wear modules)
+##### Android Wear SDK (`mobileedge-mobile` and `mobileedge-wear` modules)
 
 The `mobileedge-mobile` module contains all the APIs for connecting and interpreting data from the wearable device.
 The `mobileedge-wear` module contains service that collects the data from the watch and sends it to the phone.

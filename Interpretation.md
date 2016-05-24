@@ -18,7 +18,7 @@ To create a new interpretation class, follow these steps:
 
 **Example:** Identify when a user goes to sleep.
 
-In this example, we will create a simple algorithm that identifies a situation of sleeping (for simplicity, let's say user considered sleeping when his heart rate dropped below 64 beats per minute).
+In this example, we will create a simple algorithm that identifies a situation of sleeping (for simplicity, let's say a user  is assumed to be sleeping when his heart rate dropps below 64 beats per minute).
 
 In this example the the new interpretation will be represented by the `SleepDetection` class.
 
@@ -64,7 +64,7 @@ public class SleepDetection extends BaseInterpretation {
 }
 ```
 
-Once you have created your custom interpretation, you can register in the system using the `MobileEdgeController`.
+Once you have created your custom interpretation, you can register it in the system using the `MobileEdgeController`.
 
 Registering an interpretation
 ==========================================

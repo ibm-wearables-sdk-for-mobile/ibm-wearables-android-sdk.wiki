@@ -22,10 +22,10 @@ The repository contains the following components:
 ##### Android Wear SDK (`mobileedge-mobile` and `mobileedge-wear` modules)
 
 The `mobileedge-mobile` module contains all the APIs for connecting and interpreting data from the wearable device.
-The `mobileedge-wear` module contains service that collects the data from the watch and sends it to the phone.
+The `mobileedge-wear` module contains a service that collects the data from the watch and sends it to the phone.
 ##### Demo application (demo-mobile and demo-wear modules)
 The `demo-mobile` module contains an application that displays simple operations using the SDK (connecting to Android Wear device and receiving accelerometer data).
 The `demo-wear` module contains a simple empty `wear` activity that uses the `mobileedge-wear` service.
 ##### Record application (record-mobile and record-wear)
-The `record-mobile` module contains application for recording gestures using the Android Wear device. After recording, you will be able to use the SDK to detected the recorded gestures in your application.
-The `record-wear` module just uses the `mobileedge-wear` service (no UI Activity).
+The `record-mobile` module contains an application for recording gestures using the Android Wear device. After recording, you will be able to use the SDK to detected the recorded gestures in your application.
+The `record-wear` module uses only the `mobileedge-wear` service (no UI Activity).
